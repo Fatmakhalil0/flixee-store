@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flixee Store</title>
+<meta name="description" content="Clothes, makeup, skincare and accessories in one place.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="credit-bar">Developed by: Eng: Fatma Sobhi Khalil</div>
+
+<header class="hero">
+    <img class="hero-art" src="assets/hero.jpg" alt="" aria-hidden="true">
+    <div class="wrap hero-inner">
+        <span class="eyebrow">Flixee Store</span>
+        <h1 class="hero-title">Dress it. Glow it. Own it.</h1>
+        <p class="hero-lede">Clothes, makeup, skincare and accessories in one place. <span id="piece-count">101</span> pieces, every price on the tag.</p>
+        <div class="hero-actions">
+            <button type="button" class="cta" data-goto="clothes">Shop clothes</button>
+            <button type="button" class="cta is-outline" data-goto="makeup">Shop makeup</button>
+        </div>
+    </div>
+</header>
+
+<main class="wrap">
+    <nav class="chips" id="chips" aria-label="Shop by category"></nav>
+
+    <div class="search">
+        <label for="search-input">Search the store</label>
+        <input id="search-input" type="text" placeholder="Sneakers, blush, cardigan" autocomplete="off">
+    </div>
+
+    <div id="cart-bar" hidden></div>
+    <div id="cart-panel" hidden></div>
+
+    <p class="empty" id="empty" hidden></p>
+    <div id="sections"></div>
+    <div id="back-row" hidden><button type="button" class="back" id="back">Back to everything</button></div>
+</main>
+
+<footer class="wrap">
+    <p class="closing">Preview store. The cart and its total stay on this page; nothing is ordered, charged or sent.</p>
+</footer>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
